@@ -207,6 +207,11 @@
         "name": "Cora Lingerie (Catálogo Digital / Aplicação Real)",
         "url": "https://coralingerie.com.br",
         "github": false
+      },
+            {
+        "name": "PassFlow (PUC MINAS 4º Período)",
+        "url": "https://github.com/SymonProjetos/PassFlow-ProjetoPuc-QuartoSemestre",
+        "github": true
       }
     ],
     "professionalExperience": [
